@@ -1,0 +1,6 @@
+{
+  "name": "BLACK_WOLF AI",
+  "description": "Premium AI Assistant with a modern Security Operations Center (SOC) style, focused on education, cyber defense, software engineering, and responsible AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
